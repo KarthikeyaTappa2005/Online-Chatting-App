@@ -83,7 +83,7 @@ export const login =async (req, res) => {
         });
 
     }catch(error){
-        consolw.log("Error in login: ", error.message);
+        console.log("Error in login: ", error.message);
         res.status(500).json({
             message: "Internal server error",
         });
